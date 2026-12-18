@@ -1,0 +1,648 @@
+{
+  "data": {
+    "unique_messages": 5171,
+    "spam": 653,
+    "ham": 4518,
+    "train_size": 4136,
+    "test_size": 1035
+  },
+  "cost_weights": {
+    "false_positive": 5.0,
+    "false_negative": 1.0
+  },
+  "cv_5fold_train": {
+    "Multinomial NB": {
+      "threshold": 0.5,
+      "precision": 0.9937369519832986,
+      "recall": 0.9118773946360154,
+      "f1": 0.951048951048951,
+      "pr_auc": 0.9738728717243281,
+      "tp": 476,
+      "fp": 3,
+      "tn": 3611,
+      "fn": 46
+    },
+    "Logistic Regression": {
+      "threshold": 0.5,
+      "precision": 0.9762376237623762,
+      "recall": 0.9444444444444444,
+      "f1": 0.9600778967867576,
+      "pr_auc": 0.980634244294024,
+      "tp": 493,
+      "fp": 12,
+      "tn": 3602,
+      "fn": 29
+    },
+    "Linear SVM": {
+      "threshold": 0.0,
+      "precision": 0.9938271604938271,
+      "recall": 0.9252873563218391,
+      "f1": 0.9583333333333334,
+      "pr_auc": 0.9810773056931977,
+      "tp": 483,
+      "fp": 3,
+      "tn": 3611,
+      "fn": 39
+    }
+  },
+  "cv_logistic_tuned_threshold": {
+    "threshold": 0.64,
+    "precision": 0.9938650306748467,
+    "recall": 0.9310344827586207,
+    "f1": 0.9614243323442137,
+    "pr_auc": 0.980634244294024,
+    "tp": 486,
+    "fp": 3,
+    "tn": 3611,
+    "fn": 36
+  },
+  "test_default_threshold": {
+    "Multinomial NB": {
+      "threshold": 0.5,
+      "precision": 0.9834710743801653,
+      "recall": 0.9083969465648855,
+      "f1": 0.9444444444444444,
+      "pr_auc": 0.9820503965164957,
+      "tp": 119,
+      "fp": 2,
+      "tn": 902,
+      "fn": 12
+    },
+    "Logistic Regression": {
+      "threshold": 0.5,
+      "precision": 0.9523809523809523,
+      "recall": 0.916030534351145,
+      "f1": 0.933852140077821,
+      "pr_auc": 0.9811724495303886,
+      "tp": 120,
+      "fp": 6,
+      "tn": 898,
+      "fn": 11
+    },
+    "Linear SVM": {
+      "threshold": 0.0,
+      "precision": 0.9913793103448276,
+      "recall": 0.8778625954198473,
+      "f1": 0.9311740890688259,
+      "pr_auc": 0.9862501464243464,
+      "tp": 115,
+      "fp": 1,
+      "tn": 903,
+      "fn": 16
+    }
+  },
+  "test_logistic_tuned_threshold": {
+    "threshold": 0.64,
+    "precision": 0.9745762711864406,
+    "recall": 0.8778625954198473,
+    "f1": 0.9236947791164659,
+    "pr_auc": 0.9811724495303886,
+    "tp": 115,
+    "fp": 3,
+    "tn": 901,
+    "fn": 16
+  },
+  "chosen_threshold": 0.64,
+  "top_spam_tokens": [
+    {
+      "token": "£",
+      "weight": 10.952
+    },
+    {
+      "token": "call",
+      "weight": 8.793
+    },
+    {
+      "token": "text",
+      "weight": 7.911
+    },
+    {
+      "token": "txt",
+      "weight": 7.767
+    },
+    {
+      "token": "free",
+      "weight": 7.094
+    },
+    {
+      "token": "reply",
+      "weight": 5.8
+    },
+    {
+      "token": "2",
+      "weight": 5.731
+    },
+    {
+      "token": "to",
+      "weight": 5.58
+    },
+    {
+      "token": "www",
+      "weight": 5.5
+    },
+    {
+      "token": "mobile",
+      "weight": 5.323
+    },
+    {
+      "token": "150p",
+      "weight": 5.296
+    },
+    {
+      "token": "uk",
+      "weight": 5.206
+    },
+    {
+      "token": "com",
+      "weight": 5.147
+    },
+    {
+      "token": "your",
+      "weight": 5.083
+    },
+    {
+      "token": "stop",
+      "weight": 4.819
+    }
+  ],
+  "top_ham_tokens": [
+    {
+      "token": "i",
+      "weight": -6.678
+    },
+    {
+      "token": "me",
+      "weight": -3.655
+    },
+    {
+      "token": "my",
+      "weight": -3.609
+    },
+    {
+      "token": "ok",
+      "weight": -3.227
+    },
+    {
+      "token": "that",
+      "weight": -2.884
+    },
+    {
+      "token": "at",
+      "weight": -2.746
+    },
+    {
+      "token": "gt",
+      "weight": -2.733
+    },
+    {
+      "token": "lt",
+      "weight": -2.732
+    },
+    {
+      "token": "lt gt",
+      "weight": -2.454
+    },
+    {
+      "token": "its",
+      "weight": -2.444
+    },
+    {
+      "token": "he",
+      "weight": -2.342
+    },
+    {
+      "token": "then",
+      "weight": -2.276
+    },
+    {
+      "token": "da",
+      "weight": -2.083
+    },
+    {
+      "token": "k",
+      "weight": -2.053
+    },
+    {
+      "token": "later",
+      "weight": -1.973
+    }
+  ],
+  "misclassified_test_examples": [
+    {
+      "error": "false negative",
+      "p_spam": 0.043,
+      "text": "ringtoneking 84484",
+      "top_contributions": []
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.108,
+      "text": "In The Simpsons Movie released in July 2007 name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)",
+      "top_contributions": [
+        {
+          "token": "c",
+          "contribution": 0.93
+        },
+        {
+          "token": "day",
+          "contribution": -0.372
+        },
+        {
+          "token": "send",
+          "contribution": 0.343
+        },
+        {
+          "token": "a",
+          "contribution": 0.327
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.121,
+      "text": "Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs)",
+      "top_contributions": [
+        {
+          "token": "txt",
+          "contribution": 1.039
+        },
+        {
+          "token": "sexy",
+          "contribution": 0.45
+        },
+        {
+          "token": "a",
+          "contribution": 0.377
+        },
+        {
+          "token": "me",
+          "contribution": -0.323
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.157,
+      "text": "Latest News! Police station toilet stolen, cops have nothing to go on!",
+      "top_contributions": [
+        {
+          "token": "to",
+          "contribution": 0.581
+        },
+        {
+          "token": "latest",
+          "contribution": 0.563
+        },
+        {
+          "token": "on",
+          "contribution": 0.305
+        },
+        {
+          "token": "latest news",
+          "contribution": 0.271
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.176,
+      "text": "Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min",
+      "top_contributions": [
+        {
+          "token": "min",
+          "contribution": 0.809
+        },
+        {
+          "token": "now",
+          "contribution": 0.674
+        },
+        {
+          "token": "sex",
+          "contribution": 0.53
+        },
+        {
+          "token": "in",
+          "contribution": -0.31
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.181,
+      "text": "Would you like to see my XXX pics they are so hot they were nearly banned in the uk!",
+      "top_contributions": [
+        {
+          "token": "uk",
+          "contribution": 0.945
+        },
+        {
+          "token": "to",
+          "contribution": 0.413
+        },
+        {
+          "token": "my",
+          "contribution": -0.388
+        },
+        {
+          "token": "are so",
+          "contribution": 0.268
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.236,
+      "text": "Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min Gsex POBOX 2667 WC1N 3XX",
+      "top_contributions": [
+        {
+          "token": "min",
+          "contribution": 0.758
+        },
+        {
+          "token": "now",
+          "contribution": 0.631
+        },
+        {
+          "token": "sex",
+          "contribution": 0.496
+        },
+        {
+          "token": "pobox",
+          "contribution": 0.472
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.257,
+      "text": "Hi its LUCY Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg 2day 09099726395 Lucy x Calls£1/minMobsmoreLKPOBOX177HP51FL",
+      "top_contributions": [
+        {
+          "token": "£",
+          "contribution": 1.486
+        },
+        {
+          "token": "£ 1",
+          "contribution": 0.684
+        },
+        {
+          "token": "1",
+          "contribution": 0.587
+        },
+        {
+          "token": "at",
+          "contribution": -0.558
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.309,
+      "text": "Missed call alert. These numbers called but left no message. 07008009200",
+      "top_contributions": [
+        {
+          "token": "call",
+          "contribution": 1.639
+        },
+        {
+          "token": "message",
+          "contribution": 0.676
+        },
+        {
+          "token": "but",
+          "contribution": -0.345
+        },
+        {
+          "token": "alert",
+          "contribution": 0.288
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.406,
+      "text": "88066 FROM 88066 LOST 3POUND HELP",
+      "top_contributions": [
+        {
+          "token": "from",
+          "contribution": 1.629
+        },
+        {
+          "token": "help",
+          "contribution": 0.829
+        },
+        {
+          "token": "lost",
+          "contribution": 0.278
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.409,
+      "text": "Burger King - Wanna play footy at a top stadium? Get 2 Burger King before 1st Sept and go Large or Super with Coca-Cola and walk out a winner",
+      "top_contributions": [
+        {
+          "token": "2",
+          "contribution": 0.634
+        },
+        {
+          "token": "a",
+          "contribution": 0.331
+        },
+        {
+          "token": "with",
+          "contribution": 0.326
+        },
+        {
+          "token": "at",
+          "contribution": -0.315
+        }
+      ]
+    },
+    {
+      "error": "false positive",
+      "p_spam": 0.843,
+      "text": "I (Career Tel) have added u as a contact on INDYAROCKS.COM to send FREE SMS. To remove from phonebook - sms NO to  &lt;#&gt;",
+      "top_contributions": [
+        {
+          "token": "sms",
+          "contribution": 1.407
+        },
+        {
+          "token": "free",
+          "contribution": 1.022
+        },
+        {
+          "token": "com",
+          "contribution": 0.94
+        },
+        {
+          "token": "to",
+          "contribution": 0.871
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.523,
+      "text": "You will recieve your tone within the next 24hrs. For Terms and conditions please see Channel U Teletext Pg 750",
+      "top_contributions": [
+        {
+          "token": "your",
+          "contribution": 0.674
+        },
+        {
+          "token": "tone",
+          "contribution": 0.566
+        },
+        {
+          "token": "for",
+          "contribution": 0.42
+        },
+        {
+          "token": "you will",
+          "contribution": 0.278
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.535,
+      "text": "Bought one ringtone and now getting texts costing 3 pound offering more tones etc",
+      "top_contributions": [
+        {
+          "token": "ringtone",
+          "contribution": 1.064
+        },
+        {
+          "token": "tones",
+          "contribution": 0.994
+        },
+        {
+          "token": "now",
+          "contribution": 0.577
+        },
+        {
+          "token": "texts",
+          "contribution": 0.301
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.537,
+      "text": "ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDIA CUST SERVs SED YES. L8ER GOT MEGA BILL. 3 DONT GIV A SHIT. BAILIFF DUE IN DAYS. I O £250 3 WANT £800",
+      "top_contributions": [
+        {
+          "token": "£",
+          "contribution": 2.338
+        },
+        {
+          "token": "free",
+          "contribution": 0.92
+        },
+        {
+          "token": "i",
+          "contribution": -0.4
+        },
+        {
+          "token": "in",
+          "contribution": -0.296
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.557,
+      "text": "100 dating service cal;l 09064012103 box334sk38ch",
+      "top_contributions": [
+        {
+          "token": "service",
+          "contribution": 1.308
+        },
+        {
+          "token": "dating",
+          "contribution": 0.911
+        },
+        {
+          "token": "100",
+          "contribution": 0.765
+        },
+        {
+          "token": "dating service",
+          "contribution": 0.51
+        }
+      ]
+    },
+    {
+      "error": "false positive",
+      "p_spam": 0.688,
+      "text": "Your daily text from me – a favour this time",
+      "top_contributions": [
+        {
+          "token": "text",
+          "contribution": 1.987
+        },
+        {
+          "token": "your",
+          "contribution": 0.942
+        },
+        {
+          "token": "from",
+          "contribution": 0.887
+        },
+        {
+          "token": "me",
+          "contribution": -0.636
+        }
+      ]
+    },
+    {
+      "error": "false positive",
+      "p_spam": 0.669,
+      "text": "Dont you have message offer",
+      "top_contributions": [
+        {
+          "token": "you have",
+          "contribution": 1.72
+        },
+        {
+          "token": "message",
+          "contribution": 1.103
+        },
+        {
+          "token": "offer",
+          "contribution": 0.863
+        },
+        {
+          "token": "have",
+          "contribution": 0.365
+        }
+      ]
+    },
+    {
+      "error": "false negative",
+      "p_spam": 0.618,
+      "text": "Xmas & New Years Eve tickets are now on sale from the club, during the day from 10am till 8pm, and on Thurs, Fri & Sat night this week. They're selling fast!",
+      "top_contributions": [
+        {
+          "token": "from",
+          "contribution": 0.697
+        },
+        {
+          "token": "new",
+          "contribution": 0.509
+        },
+        {
+          "token": "sale",
+          "contribution": 0.431
+        },
+        {
+          "token": "now",
+          "contribution": 0.329
+        }
+      ]
+    }
+  ]
+}
