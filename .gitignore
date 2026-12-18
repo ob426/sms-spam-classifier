@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Trained model (rebuilt by scripts/run_experiments.py or on first CLI use)
+models/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
